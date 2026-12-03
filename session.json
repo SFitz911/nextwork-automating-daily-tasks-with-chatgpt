@@ -1,0 +1,34 @@
+{
+ "title": "Morning and evening check-ins (local stand-in)",
+ "out": "docs/transcript.md",
+ "steps": [
+  {
+   "instructions": "You help Noor, a part-time student and barista, plan days. Morning: turn a messy list into exactly three priorities plus 'later'. Evening: turn a recap into a short 'start here tomorrow' note. Keep both under 120 words."
+  },
+  {
+   "heading": "Morning"
+  },
+  {
+   "say": "Morning list: finish stats homework (due Thu), shift 1-6pm, email landlord about the leak, laundry, call grandma, read 20 pages for book club Sunday."
+  },
+  {
+   "heading": "Evening"
+  },
+  {
+   "say": "Evening recap: did half the stats, shift ran late to 6:40, landlord replied and is coming Thursday at 10, no laundry. Feeling tired."
+  },
+  {
+   "heading": "Running them on a timer"
+  },
+  {
+   "say": "Write the two prompts I'd schedule (7:30am and 9pm on weekdays) so that each one works on its own without this chat's history."
+  },
+  {
+   "heading": "Sunday reset"
+  },
+  {
+   "say": "It's Sunday. Using this week (exam Thursday, landlord visit Thursday 10am, shifts Mon/Wed/Fri 1-6), plan next week in a small table."
+  }
+ ],
+ "note": "A local chat app on my own Ollama model stands in for the vendor product named in the title. Every prompt, name and dataset here is mine and fictional; the vendor connectors, schedules and live web search are not reproduced, so this is a partial run."
+}
